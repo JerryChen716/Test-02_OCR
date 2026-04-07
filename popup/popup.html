@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">OCR 單字擷取</h1>
+    <p class="popup-desc">截取螢幕上的英文單字，自動翻譯並收藏</p>
+    <div class="popup-buttons">
+      <button id="btn-wordlist" class="popup-btn btn-primary">
+        <span class="btn-icon">📖</span>
+        開啟單字列表
+      </button>
+      <button id="btn-settings" class="popup-btn btn-secondary">
+        <span class="btn-icon">⚙️</span>
+        設定
+      </button>
+    </div>
+    <div class="popup-shortcut">
+      快捷鍵：<kbd>Ctrl+Shift+X</kbd> 啟動 OCR
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

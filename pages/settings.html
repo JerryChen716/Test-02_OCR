@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCR 單字擷取 - 設定</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="settings-container">
+    <h1>設定</h1>
+    <div class="setting-group">
+      <label for="api-key">Google Gemini API Key</label>
+      <p class="setting-hint">請至 <a href="https://aistudio.google.com/apikey" target="_blank">Google AI Studio</a> 取得 API Key</p>
+      <div class="input-row">
+        <input type="password" id="api-key" placeholder="輸入你的 Gemini API Key">
+        <button id="toggle-visibility" class="btn-icon-only" title="顯示/隱藏">👁️</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <label for="model-name">Gemini 模型名稱</label>
+      <p class="setting-hint">預設使用 <code>gemini-2.5-flash</code>，未來 Google 發布新模型時可在此更新</p>
+      <input type="text" id="model-name" placeholder="例：gemini-2.5-flash">
+    </div>
+    <button id="btn-save" class="btn-save">儲存設定</button>
+    <div id="status-msg" class="status-msg" hidden></div>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCR 單字擷取 - 單字列表</title>
+  <link rel="stylesheet" href="wordlist.css">
+</head>
+<body>
+  <div class="page-header">
+    <h1>我的單字本</h1>
+    <div class="header-actions">
+      <span id="word-count" class="word-count">0 個單字</span>
+    </div>
+  </div>
+  <div id="word-grid" class="word-grid">
+    <!-- Cards rendered by JS -->
+  </div>
+  <div id="empty-state" class="empty-state" hidden>
+    <div class="empty-icon">📖</div>
+    <p>還沒有儲存任何單字</p>
+    <p class="empty-hint">使用 <kbd>Ctrl+Shift+X</kbd> 在任何網頁上截取英文單字</p>
+  </div>
+  <script src="wordlist.js"></script>
+</body>
+</html>

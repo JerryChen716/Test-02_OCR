@@ -1,0 +1,6 @@
+node_modules/
+package-lock.json
+lib/tesseract-core-simd.wasm
+lib/tesseract-core-simd.wasm.js
+lib/worker.min.js
+lib/tesseract.min.js

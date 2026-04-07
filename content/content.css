@@ -1,0 +1,33 @@
+/* OCR Overlay */
+#ocr-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 2147483647;
+  cursor: crosshair;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+#ocr-selection {
+  position: absolute;
+  border: 2px solid #1a73e8;
+  background: rgba(26, 115, 232, 0.12);
+  pointer-events: none;
+}
+
+#ocr-overlay-hint {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  z-index: 2147483647;
+  pointer-events: none;
+}

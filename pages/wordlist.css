@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+.page-header {
+  background: #fff;
+  padding: 20px 32px;
+  border-bottom: 1px solid #e8eaed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.page-header h1 {
+  font-size: 22px;
+  color: #1a73e8;
+}
+
+.word-count {
+  font-size: 14px;
+  color: #888;
+}
+
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+  padding: 24px 32px;
+}
+
+/* Card */
+.word-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s, transform 0.15s;
+  position: relative;
+}
+
+.word-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.word-card.pinned {
+  border-left: 4px solid #fbbc04;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.card-word {
+  font-size: 24px;
+  font-weight: 700;
+  color: #202124;
+}
+
+.card-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.card-btn {
+  background: none;
+  border: 1px solid #e8eaed;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.card-btn:hover {
+  background: #f0f2f5;
+}
+
+.card-btn.btn-pin {
+  color: #fbbc04;
+}
+
+.card-btn.btn-pin.active {
+  background: #fef7e0;
+  border-color: #fbbc04;
+}
+
+.card-btn.btn-delete {
+  color: #c5221f;
+}
+
+.card-btn.btn-delete:hover {
+  background: #fce8e6;
+}
+
+.card-translation {
+  font-size: 18px;
+  color: #1a73e8;
+  margin-bottom: 4px;
+}
+
+.card-pos {
+  font-size: 13px;
+  color: #888;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.card-divider {
+  height: 1px;
+  background: #f0f2f5;
+  margin: 12px 0;
+}
+
+.card-section-title {
+  font-size: 11px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.card-example {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+.card-example-trans {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.card-date {
+  font-size: 11px;
+  color: #bbb;
+  margin-top: 12px;
+  text-align: right;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: #888;
+}
+
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.empty-state p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.empty-hint {
+  font-size: 13px;
+  color: #aaa;
+}
+
+kbd {
+  background: #e8eaed;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 12px;
+  font-family: monospace;
+}
